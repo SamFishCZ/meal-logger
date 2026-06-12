@@ -1,0 +1,10 @@
+# Dependencies (only relevant if Node.js is ever installed for the Vite build)
+node_modules/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# Claude Code local overrides (machine-specific)
+.claude/settings.local.json
